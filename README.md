@@ -24,7 +24,7 @@ Then ask:
 
 > I am starting a research project on [TOPIC]. Read `CLAUDE.md` and help me set up.
 
-The original `.claude/` skills, agents, rules, and hooks are preserved.
+The original `.claude/` skills, agents, rules, and hooks are preserved. The additional `/accounting-analyze` skill adds SAS and Stata without replacing the original `/analyze` workflow.
 
 ## Shared research structure
 

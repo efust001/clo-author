@@ -41,6 +41,7 @@ manuscript, bibliography, analysis code, and field profile.
 2. Update `.claude/references/domain-profile.md` only when project-specific choices differ from the accounting defaults.
 3. Use `/discover interview [topic]` or `/new-project [topic]` for the original Claude workflow.
 4. Identify the main empirical language and the SAS-to-Stata handoff, if any.
+5. Use `/accounting-analyze` for SAS or Stata work; retain `/analyze` for established R, Python, or Julia workflows.
 
 ---
 
@@ -122,7 +123,8 @@ SAS and Stata programs require separately licensed runtimes. If a runtime is una
 | `/new-project [topic]` | Full pipeline: idea to paper |
 | `/discover [mode] [topic]` | Interview, literature, data, and ideation |
 | `/strategize [mode] [question]` | Identification, pre-analysis plan, or theory |
-| `/analyze [dataset]` | End-to-end analysis; apply SAS/Stata routing above |
+| `/accounting-analyze [dataset]` | End-to-end SAS, Stata, or SAS-to-Stata accounting analysis |
+| `/analyze [dataset]` | Original R, Python, or Julia analysis workflow |
 | `/write [section]` | Draft and revise manuscript sections |
 | `/review [file/--flag]` | Paper, code, methods, or peer review |
 | `/revise [report]` | Classify and address reviewer comments |
